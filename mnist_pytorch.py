@@ -12,9 +12,9 @@ class NeuralNetwork(nn.Module):
         super().__init__()
         self.flatten = nn.Flatten()
         self.linear_sigmoid = nn.Sequential(
-            nn.Linear(28*28, 30),
+            nn.Linear(28*28, 100),
             nn.Sigmoid(),
-            nn.Linear(30, 10),
+            nn.Linear(100, 10),
             nn.Sigmoid(),
         )
 
